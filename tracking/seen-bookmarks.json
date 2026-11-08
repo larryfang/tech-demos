@@ -78,7 +78,9 @@
       "slug": "hypit-studio",
       "date": "2026-09-17",
       "status": "built",
-      "relatedIds": ["2100070815874285734"]
+      "relatedIds": [
+        "2100070815874285734"
+      ]
     },
     {
       "id": "2090248229648826426",
@@ -96,7 +98,9 @@
       "repo": "https://github.com/typesafe-ai/typesafe-sdk-js",
       "slug": "jev-lab",
       "date": "2026-09-21",
-      "relatedIds": ["2100984487802708306"]
+      "relatedIds": [
+        "2100984487802708306"
+      ]
     },
     {
       "id": "2095952693500297537",
@@ -167,6 +171,15 @@
       "repo": "https://github.com/nightly-labs/openbot",
       "slug": "openbot-team-room",
       "date": "2026-11-03",
+      "status": "built"
+    },
+    {
+      "id": "2119080693233754506",
+      "title": "agent-desktop",
+      "url": "https://x.com/Pluvio9yte/status/2119080693233754506",
+      "repo": "https://github.com/vercel-labs/agent-desktop",
+      "slug": "desktop-ref-lab",
+      "date": "2026-11-09",
       "status": "built"
     }
   ],
@@ -240,7 +253,9 @@
       "date": "2026-09-17",
       "builtDate": "2026-09-17",
       "pr": "https://github.com/larryfang/tech-demos/pull/8",
-      "relatedIds": ["2100070815874285734"]
+      "relatedIds": [
+        "2100070815874285734"
+      ]
     },
     {
       "id": "2090248229648826426",
@@ -321,6 +336,15 @@
       "date": "2026-11-03",
       "builtDate": "2026-11-03",
       "pr": "https://github.com/larryfang/tech-demos/pull/26"
+    },
+    {
+      "id": "2119080693233754506",
+      "title": "agent-desktop",
+      "url": "https://x.com/Pluvio9yte/status/2119080693233754506",
+      "repo": "https://github.com/vercel-labs/agent-desktop",
+      "slug": "desktop-ref-lab",
+      "date": "2026-11-09",
+      "builtDate": "2026-11-08"
     }
   ]
 }
