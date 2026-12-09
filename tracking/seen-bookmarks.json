@@ -429,7 +429,8 @@
       "repo": "https://github.com/modelcontextprotocol/typescript-sdk",
       "slug": "mcp-skills-tasks-lab",
       "date": "2026-11-26",
-      "builtDate": "2026-12-09"
+      "builtDate": "2026-12-09",
+      "pr": "https://github.com/larryfang/tech-demos/pull/32"
     }
   ]
 }
