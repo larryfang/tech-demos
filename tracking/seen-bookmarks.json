@@ -391,7 +391,8 @@
       "repo": "https://github.com/google-gemini/demolab",
       "slug": "deep-research-lab",
       "date": "2026-11-30",
-      "builtDate": "2026-12-09"
+      "builtDate": "2026-12-09",
+      "pr": "https://github.com/larryfang/tech-demos/pull/30"
     }
   ]
 }
