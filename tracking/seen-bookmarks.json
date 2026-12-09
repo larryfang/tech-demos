@@ -199,6 +199,15 @@
       "slug": "openmotion-remix-lab",
       "date": "2026-11-18",
       "status": "built"
+    },
+    {
+      "id": "2126312946389377447",
+      "title": "Gemini DemoLab deep-research",
+      "url": "https://x.com/_philschmid/status/2126312946389377447",
+      "repo": "https://github.com/google-gemini/demolab",
+      "slug": "deep-research-lab",
+      "date": "2026-11-30",
+      "status": "built"
     }
   ],
   "built": [
@@ -374,6 +383,15 @@
       "date": "2026-11-18",
       "builtDate": "2026-11-17",
       "pr": "https://github.com/larryfang/tech-demos/pull/29"
+    },
+    {
+      "id": "2126312946389377447",
+      "title": "Gemini DemoLab deep-research",
+      "url": "https://x.com/_philschmid/status/2126312946389377447",
+      "repo": "https://github.com/google-gemini/demolab",
+      "slug": "deep-research-lab",
+      "date": "2026-11-30",
+      "builtDate": "2026-12-09"
     }
   ]
 }
