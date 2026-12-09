@@ -448,7 +448,8 @@
       "repo": "https://github.com/google-gemini/gemini-api-cli",
       "slug": "gemini-api-cockpit",
       "date": "2026-11-25",
-      "builtDate": "2026-12-09"
+      "builtDate": "2026-12-09",
+      "pr": "https://github.com/larryfang/tech-demos/pull/33"
     }
   ]
 }
