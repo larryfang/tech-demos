@@ -208,6 +208,15 @@
       "slug": "deep-research-lab",
       "date": "2026-11-30",
       "status": "built"
+    },
+    {
+      "id": "2130133357598065100",
+      "title": "Cohere Transcribe 2.0 Nano (cohere-metal)",
+      "url": "https://x.com/Neuralithic/status/2130133357598065100",
+      "repo": "https://github.com/BradleyFarquharson/cohere-metal",
+      "slug": "transcribe-nano-lab",
+      "date": "2026-12-09",
+      "status": "built"
     }
   ],
   "built": [
@@ -393,6 +402,15 @@
       "date": "2026-11-30",
       "builtDate": "2026-12-09",
       "pr": "https://github.com/larryfang/tech-demos/pull/30"
+    },
+    {
+      "id": "2130133357598065100",
+      "title": "Cohere Transcribe 2.0 Nano (cohere-metal)",
+      "url": "https://x.com/Neuralithic/status/2130133357598065100",
+      "repo": "https://github.com/BradleyFarquharson/cohere-metal",
+      "slug": "transcribe-nano-lab",
+      "date": "2026-12-09",
+      "builtDate": "2026-12-09"
     }
   ]
 }
