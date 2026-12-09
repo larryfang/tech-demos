@@ -226,6 +226,15 @@
       "slug": "mcp-skills-tasks-lab",
       "date": "2026-11-26",
       "status": "built"
+    },
+    {
+      "id": "2124630542738202805",
+      "title": "gemini-api-cli",
+      "url": "https://x.com/don_tech1/status/2124630542738202805",
+      "repo": "https://github.com/google-gemini/gemini-api-cli",
+      "slug": "gemini-api-cockpit",
+      "date": "2026-11-25",
+      "status": "built"
     }
   ],
   "built": [
@@ -431,6 +440,15 @@
       "date": "2026-11-26",
       "builtDate": "2026-12-09",
       "pr": "https://github.com/larryfang/tech-demos/pull/32"
+    },
+    {
+      "id": "2124630542738202805",
+      "title": "gemini-api-cli",
+      "url": "https://x.com/don_tech1/status/2124630542738202805",
+      "repo": "https://github.com/google-gemini/gemini-api-cli",
+      "slug": "gemini-api-cockpit",
+      "date": "2026-11-25",
+      "builtDate": "2026-12-09"
     }
   ]
 }

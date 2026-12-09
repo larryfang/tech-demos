@@ -1,0 +1,1 @@
+{"dry_run":true,"request":{"method":"POST","url":"https://generativelanguage.googleapis.com/v1beta/interactions","headers":{"Accept":["text/event-stream"],"Content-Type":["application/json"],"User-Agent":["google-genai-cli/0.7.0 gl-go/go1.26.10"]},"body":{"input":"Hello from the cockpit","model":"gemini-4-neon","stream":true}}}
