@@ -410,7 +410,8 @@
       "repo": "https://github.com/BradleyFarquharson/cohere-metal",
       "slug": "transcribe-nano-lab",
       "date": "2026-12-09",
-      "builtDate": "2026-12-09"
+      "builtDate": "2026-12-09",
+      "pr": "https://github.com/larryfang/tech-demos/pull/31"
     }
   ]
 }
