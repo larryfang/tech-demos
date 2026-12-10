@@ -168,6 +168,15 @@
       "slug": "openbot-team-room",
       "date": "2026-11-03",
       "status": "built"
+    },
+    {
+      "id": "2130877894243364959",
+      "title": "Orca Bots",
+      "url": "https://x.com/Pluvio9yte/status/2130877894243364959",
+      "repo": "https://github.com/stablyai/orca",
+      "slug": "orca-bot-fleet-lab",
+      "date": "2026-12-11",
+      "status": "built"
     }
   ],
   "built": [
@@ -321,6 +330,15 @@
       "date": "2026-11-03",
       "builtDate": "2026-11-03",
       "pr": "https://github.com/larryfang/tech-demos/pull/26"
+    },
+    {
+      "id": "2130877894243364959",
+      "title": "Orca Bots",
+      "url": "https://x.com/Pluvio9yte/status/2130877894243364959",
+      "repo": "https://github.com/stablyai/orca",
+      "slug": "orca-bot-fleet-lab",
+      "date": "2026-12-11",
+      "builtDate": "2026-12-11"
     }
   ]
 }
