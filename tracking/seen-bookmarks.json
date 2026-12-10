@@ -235,6 +235,15 @@
       "slug": "gemini-api-cockpit",
       "date": "2026-11-25",
       "status": "built"
+    },
+    {
+      "id": "2130377920824877172",
+      "title": "Unhobbling agent harnesses",
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "repo": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "slug": "harness-unhobble-lab",
+      "date": "2026-12-10",
+      "status": "built"
     }
   ],
   "built": [
@@ -450,6 +459,15 @@
       "date": "2026-11-25",
       "builtDate": "2026-12-09",
       "pr": "https://github.com/larryfang/tech-demos/pull/33"
+    },
+    {
+      "id": "2130377920824877172",
+      "title": "Unhobbling agent harnesses",
+      "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+      "repo": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "slug": "harness-unhobble-lab",
+      "date": "2026-12-10",
+      "builtDate": "2026-12-10"
     }
   ]
 }
