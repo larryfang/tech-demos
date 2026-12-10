@@ -217,6 +217,15 @@
       "slug": "transcribe-nano-lab",
       "date": "2026-12-09",
       "status": "built"
+    },
+    {
+      "id": "2125289794871963935",
+      "title": "MCP Skills over MCP + Tasks",
+      "url": "https://x.com/ClaudeDevs/status/2125289794871963935",
+      "repo": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "slug": "mcp-skills-tasks-lab",
+      "date": "2026-11-26",
+      "status": "built"
     }
   ],
   "built": [
@@ -412,6 +421,16 @@
       "date": "2026-12-09",
       "builtDate": "2026-12-09",
       "pr": "https://github.com/larryfang/tech-demos/pull/31"
+    },
+    {
+      "id": "2125289794871963935",
+      "title": "MCP Skills over MCP + Tasks",
+      "url": "https://x.com/ClaudeDevs/status/2125289794871963935",
+      "repo": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "slug": "mcp-skills-tasks-lab",
+      "date": "2026-11-26",
+      "builtDate": "2026-12-09",
+      "pr": "https://github.com/larryfang/tech-demos/pull/32"
     }
   ]
 }
