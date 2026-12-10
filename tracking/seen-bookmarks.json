@@ -338,7 +338,8 @@
       "repo": "https://github.com/stablyai/orca",
       "slug": "orca-bot-fleet-lab",
       "date": "2026-12-11",
-      "builtDate": "2026-12-11"
+      "builtDate": "2026-12-11",
+      "pr": "https://github.com/larryfang/tech-demos/pull/35"
     }
   ]
 }
