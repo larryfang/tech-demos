@@ -467,7 +467,8 @@
       "repo": "https://claude.dev/blog/unhobbling-agent-harnesses/",
       "slug": "harness-unhobble-lab",
       "date": "2026-12-10",
-      "builtDate": "2026-12-10"
+      "builtDate": "2026-12-10",
+      "pr": "https://github.com/larryfang/tech-demos/pull/34"
     }
   ]
 }
