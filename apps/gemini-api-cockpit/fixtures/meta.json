@@ -1,0 +1,6 @@
+{
+  "cli": "gemini-api",
+  "version": "0.7.0",
+  "captured": "2026-12-09",
+  "notes": "Captured locally with no API key. --dry-run does not touch the network. generate and image --schema are the same ModelInteraction document."
+}
